@@ -1,3 +1,8 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Offset for fixed header */
+}
+
 body {
     font-family: 'Orbitron', sans-serif;
     margin: 0;
@@ -5,6 +10,7 @@ body {
     color: #fff;
     overflow-x: hidden;
     /* Hide horizontal scrollbar, allow vertical */
+    padding-top: 80px; /* Prevent content from hiding behind fixed header */
 }
 
 #starfield {
@@ -15,6 +21,60 @@ body {
     height: 100%;
     z-index: -1;
     /* Place canvas behind other content */
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 2rem;
+    z-index: 1000;
+    background: rgba(10, 10, 20, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+nav {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+.nav-links a {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff;
+    text-shadow: 0 0 5px #39ff14, 0 0 15px #39ff14, 0 0 25px #39ff14;
+}
+
+.nav-toggle {
+    display: none; /* Hidden on desktop */
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
 }
 
 main {
@@ -145,6 +205,12 @@ button:hover {
     box-shadow: 0 0 20px rgba(57, 255, 20, 0.15);
 }
 
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
 /* --- Responsive Design --- */
 @media (max-width: 768px) {
     .hero h1 {
@@ -152,5 +218,69 @@ button:hover {
         /* Half of the original 4.2rem for smaller screens */
         padding: 0 15px;
         /* Add padding to prevent text from touching screen edges */
+    }
+
+    header {
+        padding: 0 1rem;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .hamburger {
+        display: block;
+        position: relative;
+        width: 25px;
+        height: 2px;
+        background: #39ff14;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .hamburger::before,
+    .hamburger::after {
+        content: '';
+        position: absolute;
+        width: 25px;
+        height: 2px;
+        background: #39ff14;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .hamburger::before {
+        transform: translateY(-8px);
+    }
+
+    .hamburger::after {
+        transform: translateY(8px);
+    }
+
+    .nav-toggle.active .hamburger {
+        background: transparent; /* Hides the middle bar */
+    }
+
+    .nav-toggle.active .hamburger::before {
+        transform: rotate(45deg);
+    }
+
+    .nav-toggle.active .hamburger::after {
+        transform: rotate(-45deg);
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 80px;
+        left: -100%; /* Start off-screen */
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: rgba(10, 10, 20, 0.9);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: left 0.4s ease-in-out;
+    }
+
+    .nav-links.active {
+        left: 0; /* Slide in */
     }
 }

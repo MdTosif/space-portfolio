@@ -13,6 +13,21 @@
 </head>
 
 <body>
+    <header>
+        <nav>
+            <a href="#" class="nav-logo">MD TOSIF</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a href="#socials">Socials</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+
     <canvas id="starfield"></canvas>
 
     <main>
@@ -22,43 +37,39 @@
             <div class="scroll-indicator">Scroll Down</div>
         </section>
 
-        <section class="content-section">
+        <section id="about" class="content-section">
+            <h2 data-aos="fade-up">About Me</h2>
+            <div class="card" data-aos="fade-up">
+                <p>As a dedicated software engineer, I thrive on transforming complex challenges into elegant, high-performance solutions. My journey in technology is driven by a relentless pursuit of knowledge and a passion for building software that is not only functional but also scalable and maintainable. I specialize in full-stack development and cloud infrastructure, and am always exploring new frontiers in the digital space.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2 data-aos="fade-up">Projects</h2>
             <div class="card" data-aos="fade-up">
                 <h2>Mission Log: 24.7.1</h2>
                 <p>System analysis complete. The parallax drive is stable, and the starfield simulation is running at
                     100% efficiency. All UI elements are nominal.</p>
-                <button id="change-text-btn">Visit Website</button>
-                <button id="change-text-btn">Visit Github</button>
+                <div class="button-group">
+                    <button>Visit Website</button>
+                    <button>Visit Github</button>
+                </div>
             </div>
             <div class="card" data-aos="fade-up" data-aos-delay="100">
                 <h2>System Alert</h2>
                 <p>Unidentified energy signature detected. The source appears to be user interaction. Monitoring the
                     "Click Me" button for further anomalies.</p>
             </div>
-            <div class="card" data-aos="fade-up" data-aos-delay="100">
-                <h2>Data Core</h2>
-                <p>The 'Orbitron' typeface has been successfully integrated. All textual displays are now rendered with
-                    a retro-futuristic aesthetic, as per the directive.</p>
-            </div>
+        </section>
 
-            <div class="card" data-aos="fade-up">
-                <h2>Mission Log: 24.7.1</h2>
-                <p>System analysis complete. The parallax drive is stable, and the starfield simulation is running at
-                    100%
-                    efficiency. All UI elements are nominal.</p>
-            </div>
-            <div class="card" data-aos="fade-up" data-aos-delay="100">
-                <h2>System Alert</h2>
-                <p>Unidentified energy signature detected. The source appears to be user interaction. Monitoring the
-                    "Click Me"
-                    button for further anomalies.</p>
-            </div>
-            <div class="card" data-aos="fade-up" data-aos-delay="100">
-                <h2>Data Core</h2>
-                <p>The 'Orbitron' typeface has been successfully integrated. All textual displays are now rendered with
-                    a
-                    retro-futuristic aesthetic, as per the directive.</p>
-            </div>
+        <section id="blogs" class="content-section">
+            <h2 data-aos="fade-up">Blogs</h2>
+            <div class="card" data-aos="fade-up"><p>Coming soon... My thoughts and findings on recent tech explorations will be documented here.</p></div>
+        </section>
+
+        <section id="socials" class="content-section">
+            <h2 data-aos="fade-up">Socials</h2>
+            <div class="card" data-aos="fade-up"><p>Connect with me on various platforms. Links will be available here shortly.</p></div>
         </section>
     </main>
 

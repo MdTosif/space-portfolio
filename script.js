@@ -1,19 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Initialize the AOS (Animate on Scroll) library
-    AOS.init({ duration: 1000, once: false });
+    AOS.init({ duration: 800, once: false });
 
-    // --- Original button functionality can remain ---
-    const heading = document.getElementById('main-heading');
-    const button = document.getElementById('change-text-btn');
+    // --- Nav Toggle ---
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
 
-    if (button && heading) {
-        button.addEventListener('click', () => {
-            if (heading.textContent === 'Hello, World!') {
-                heading.textContent = 'You clicked the button!';
-            } else {
-                heading.textContent = 'Hello, World!';
-            }
-        });
+    if (navToggle && navLinks) {
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            navToggle.classList.toggle('active');
+        })
     }
 
     // --- Starfield Animation ---

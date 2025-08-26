@@ -217,8 +217,8 @@ button:hover {
     border: 1px solid rgba(192, 132, 252, 0.5);
     border-radius: 15px;
     padding: 25px;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
     /* For Safari */
     box-shadow: 0 0 20px rgba(192, 132, 252, 0.15);
 }

@@ -1,4 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Initialize the AOS (Animate on Scroll) library
+    AOS.init({ duration: 1000, once: false });
+
     // --- Original button functionality can remain ---
     const heading = document.getElementById('main-heading');
     const button = document.getElementById('change-text-btn');

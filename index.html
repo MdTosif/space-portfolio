@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,17 +8,62 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <canvas id="starfield"></canvas>
 
     <main>
-        <h1 id="main-heading">Hello, World!</h1>
-        <p>This is a simple web page created by Gemini Code Assist.</p>
-        <button id="change-text-btn">Click Me!</button>
+        <section class="hero">
+            <h1 id="main-heading">Md Tosif <br>Software Engineer</h1>
+            <p>Exploring complexity to engineer elegant and effective solutions.</p>
+            <div class="scroll-indicator">Scroll Down</div>
+        </section>
+
+        <section class="content-section">
+            <div class="card" data-aos="fade-up">
+                <h2>Mission Log: 24.7.1</h2>
+                <p>System analysis complete. The parallax drive is stable, and the starfield simulation is running at
+                    100% efficiency. All UI elements are nominal.</p>
+                <button id="change-text-btn">Visit Website</button>
+                <button id="change-text-btn">Visit Github</button>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h2>System Alert</h2>
+                <p>Unidentified energy signature detected. The source appears to be user interaction. Monitoring the
+                    "Click Me" button for further anomalies.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h2>Data Core</h2>
+                <p>The 'Orbitron' typeface has been successfully integrated. All textual displays are now rendered with
+                    a retro-futuristic aesthetic, as per the directive.</p>
+            </div>
+
+            <div class="card" data-aos="fade-up">
+                <h2>Mission Log: 24.7.1</h2>
+                <p>System analysis complete. The parallax drive is stable, and the starfield simulation is running at
+                    100%
+                    efficiency. All UI elements are nominal.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h2>System Alert</h2>
+                <p>Unidentified energy signature detected. The source appears to be user interaction. Monitoring the
+                    "Click Me"
+                    button for further anomalies.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <h2>Data Core</h2>
+                <p>The 'Orbitron' typeface has been successfully integrated. All textual displays are now rendered with
+                    a
+                    retro-futuristic aesthetic, as per the directive.</p>
+            </div>
+        </section>
     </main>
-    
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>

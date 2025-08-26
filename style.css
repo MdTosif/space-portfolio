@@ -125,8 +125,15 @@ a {
 }
 
 /* --- Hero Section Specifics --- */
-.hero h1 {
+h1 {
     font-size: 4.2rem;
+    color: #ffffff;
+    text-shadow: 0 0 7px rgba(255, 255, 255, 0.8), 0 0 20px #c084fc, 0 0 42px #c084fc;
+    margin: 0;
+}
+
+h2 {
+    font-size: 2.7rem;
     color: #ffffff;
     text-shadow: 0 0 7px rgba(255, 255, 255, 0.8), 0 0 20px #c084fc, 0 0 42px #c084fc;
     margin: 0;

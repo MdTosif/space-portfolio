@@ -30,14 +30,13 @@ header {
     width: 100%;
     padding: 0 2rem;
     z-index: 1000;
-    background: rgba(10, 10, 20, 0.5);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
     border-bottom: 1px solid rgba(57, 255, 20, 0.3);
 }
 
 nav {
-    height: 80px;
+    height: 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;

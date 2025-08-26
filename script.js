@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
             y: Math.random() * canvas.height,
             radius: Math.random() * 1.5 + 0.5, // Star radius
             // Velocity creates a parallax effect
-            velocity: Math.random() * 1 + 0.2 
+            velocity: Math.random() * 1 + 1
         });
     }
 
